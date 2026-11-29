@@ -1,0 +1,54 @@
+{
+  "root": {
+    "text": "Schweiz und EU",
+    "children": [
+      {
+        "text": "Weg der Schweiz",
+        "children": [
+          {
+            "text": "Haltung in den 1950er-Jahren",
+            "children": []
+          },
+          {
+            "text": "EFTA",
+            "children": []
+          },
+          {
+            "text": "EWR-Abstimmung 1992",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Bilaterale I",
+        "children": [
+          {
+            "text": "Personenfreizügigkeit",
+            "children": []
+          },
+          {
+            "text": "Weitere Dossiers",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Bilaterale II",
+        "children": [
+          {
+            "text": "Schengen",
+            "children": []
+          },
+          {
+            "text": "Dublin",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Aktuelle Probleme",
+        "children": []
+      }
+    ]
+  }
+}

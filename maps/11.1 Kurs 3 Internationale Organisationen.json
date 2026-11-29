@@ -1,0 +1,46 @@
+{
+  "root": {
+    "text": "Internationale Organisationen",
+    "children": [
+      {
+        "text": "UNO",
+        "children": [
+          {
+            "text": "Ziele",
+            "children": []
+          },
+          {
+            "text": "Bedeutung",
+            "children": []
+          },
+          {
+            "text": "Beitritt der Schweiz",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "WTO",
+        "children": [
+          {
+            "text": "Ziele",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "NATO",
+        "children": [
+          {
+            "text": "Ziele",
+            "children": []
+          },
+          {
+            "text": "Beziehung zur Schweiz",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

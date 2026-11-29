@@ -1,0 +1,58 @@
+{
+  "root": {
+    "text": "Europäische Union",
+    "children": [
+      {
+        "text": "Entstehung",
+        "children": [
+          {
+            "text": "Gründe nach 1945",
+            "children": []
+          },
+          {
+            "text": "Montanunion (EGKS)",
+            "children": []
+          },
+          {
+            "text": "EWG",
+            "children": []
+          },
+          {
+            "text": "Vertrag von Maastricht",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Binnenmarkt",
+        "children": [
+          {
+            "text": "Vier Grundfreiheiten",
+            "children": []
+          },
+          {
+            "text": "Bedeutung für die Mitgliedstaaten",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "EU heute",
+        "children": [
+          {
+            "text": "Mitgliedstaaten",
+            "children": []
+          },
+          {
+            "text": "Euro-Zone",
+            "children": []
+          },
+          {
+            "text": "Europäische Zentralbank (EZB)",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}
