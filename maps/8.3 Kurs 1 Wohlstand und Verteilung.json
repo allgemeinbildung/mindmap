@@ -1,0 +1,54 @@
+{
+  "root": {
+    "text": "Wohlstand und Verteilung",
+    "children": [
+      {
+        "text": "Wohlstand und Wohlfahrt",
+        "children": [
+          {
+            "text": "Wohlfahrt",
+            "children": []
+          },
+          {
+            "text": "Wohlstand",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "BIP",
+        "children": [
+          {
+            "text": "Definition",
+            "children": []
+          },
+          {
+            "text": "Drei Berechnungsarten",
+            "children": []
+          },
+          {
+            "text": "Nominal und real",
+            "children": []
+          },
+          {
+            "text": "BIP pro Kopf",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Einkommens- und Vermögensverteilung",
+        "children": [
+          {
+            "text": "Lorenzkurve",
+            "children": []
+          },
+          {
+            "text": "Situation in der Schweiz",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

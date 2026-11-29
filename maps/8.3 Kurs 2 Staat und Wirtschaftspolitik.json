@@ -1,0 +1,54 @@
+{
+  "root": {
+    "text": "Staat und Wirtschaftspolitik",
+    "children": [
+      {
+        "text": "Wirtschaftsformen",
+        "children": [
+          {
+            "text": "Freie Marktwirtschaft",
+            "children": []
+          },
+          {
+            "text": "Zentrale Planwirtschaft",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Soziale Marktwirtschaft",
+        "children": [
+          {
+            "text": "Rechtssystem",
+            "children": []
+          },
+          {
+            "text": "«gerechte» Verteilung",
+            "children": []
+          },
+          {
+            "text": "Marktversagen beheben",
+            "children": []
+          },
+          {
+            "text": "Staatsversagen",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Wirtschaftspolitik",
+        "children": [
+          {
+            "text": "Ziele der Wirtschaftspolitik",
+            "children": []
+          },
+          {
+            "text": "Konjunktur und Konjunkturzyklus",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

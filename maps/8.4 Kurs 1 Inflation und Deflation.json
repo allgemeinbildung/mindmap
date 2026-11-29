@@ -1,0 +1,46 @@
+{
+  "root": {
+    "text": "Inflation und Deflation",
+    "children": [
+      {
+        "text": "Inflation",
+        "children": [
+          {
+            "text": "Definition und Ursachen",
+            "children": []
+          },
+          {
+            "text": "Lohn-Preis-Spirale",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Folgen der Inflation",
+        "children": [
+          {
+            "text": "für Private",
+            "children": []
+          },
+          {
+            "text": "für Unternehmen und Staat",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Deflation",
+        "children": [
+          {
+            "text": "Definition und Ursachen",
+            "children": []
+          },
+          {
+            "text": "Probleme und Folgen",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

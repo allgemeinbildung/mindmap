@@ -1,0 +1,50 @@
+{
+  "root": {
+    "text": "Landesindex und Nationalbank",
+    "children": [
+      {
+        "text": "Landesindex (LIK)",
+        "children": [
+          {
+            "text": "Definition und Zweck",
+            "children": []
+          },
+          {
+            "text": "Warenkorb und Berechnung",
+            "children": []
+          },
+          {
+            "text": "Anwendungen und Grenzen",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Nationalbank (SNB)",
+        "children": [
+          {
+            "text": "Aufgaben und Ziele",
+            "children": []
+          },
+          {
+            "text": "Instrumente (Geldpolitik)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Bekämpfung",
+        "children": [
+          {
+            "text": "der Inflation",
+            "children": []
+          },
+          {
+            "text": "der Deflation",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

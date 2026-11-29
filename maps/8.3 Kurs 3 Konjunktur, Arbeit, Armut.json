@@ -1,0 +1,58 @@
+{
+  "root": {
+    "text": "Konjunktur, Arbeit, Armut",
+    "children": [
+      {
+        "text": "Die vier Phasen",
+        "children": [
+          {
+            "text": "Aufschwung",
+            "children": []
+          },
+          {
+            "text": "Hochkonjunktur",
+            "children": []
+          },
+          {
+            "text": "Abschwung",
+            "children": []
+          },
+          {
+            "text": "Rezession",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Konjunkturpolitik",
+        "children": [
+          {
+            "text": "Schlechte Zeiten",
+            "children": []
+          },
+          {
+            "text": "Gute Zeiten",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "Arbeitslosigkeit und Armut",
+        "children": [
+          {
+            "text": "Arbeitslosigkeit",
+            "children": []
+          },
+          {
+            "text": "Armut",
+            "children": []
+          },
+          {
+            "text": "Working Poor",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}
